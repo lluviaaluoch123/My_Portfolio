@@ -1,0 +1,168 @@
+/* Color Palette (Simplified): */
+/* Primary: #1e3a5a (Deep Blue) */
+/* Accent: #4CAF50 (Green) */
+/* Background: #f7f7f7 (Light Gray) */
+/* Text: #333 */
+
+/* 1. General Reset and Base Styles */
+* {
+    /* Ensures padding and border don't increase the total width/height of elements */
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f7f7f7; /* Simple light background */
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3 {
+    color: #1e3a5a; 
+    margin-bottom: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #4CAF50; 
+}
+
+header {
+    background: #1e3a5a; 
+    color: white;
+    padding: 15px 0;
+    text-align: center; 
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex; 
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul a {
+    color: white;
+    padding: 5px 10px;
+}
+
+nav ul a:hover {
+    background-color: #4CAF50; 
+}
+
+section {
+    padding: 40px 0;
+    text-align: center;
+}
+/* About section */
+.hero {
+    background: white;
+    border-bottom: 2px solid #4CAF50; 
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    background-color: #ccc; 
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: block;
+}
+
+.button {
+    display: inline-block;
+    background: #4CAF50; 
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.button:hover {
+    background: #388e3c; 
+}
+
+.skills-section {
+    background-color: #e8e8e8; /
+}
+
+.skills-list {
+
+    max-width: 600px;
+    margin: 20px auto;
+    display: flex; 
+    justify-content: center;
+    gap: 10px;
+}
+
+.skill-card {
+    background: white;
+    padding: 8px 15px;
+    border: 1px solid green;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.project-grid {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.contact-section {
+    background-color: #1e3a5a; 
+    color: whitesmoke;
+}
+
+.contact-section h2, .contact-section p {
+    color: whitesmoke;
+}
+
+.contact-section form {
+    max-width: 400px;
+    margin: 20px auto 0;
+}
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid lavenderblush;
+    border-radius: 3px;
+}
+
+.contact-section textarea {
+    resize: vertical; 
+}
+
+footer {
+    background: #333;
+    color: #ccc;
+    text-align: center;
+    padding: 15px 0;
+}
