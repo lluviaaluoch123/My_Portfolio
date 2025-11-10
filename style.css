@@ -1,12 +1,6 @@
-/* Color Palette (Simplified): */
-/* Primary: #1e3a5a (Deep Blue) */
-/* Accent: #4CAF50 (Green) */
-/* Background: #f7f7f7 (Light Gray) */
-/* Text: #333 */
 
-/* 1. General Reset and Base Styles */
 * {
-    /* Ensures padding and border don't increase the total width/height of elements */
+   
     box-sizing: border-box; 
     margin: 0;
     padding: 0;
@@ -15,7 +9,7 @@
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
-    background-color: #f7f7f7; /* Simple light background */
+    background-color: #f7f7f7; 
     color: #333;
 }
 
@@ -70,19 +64,41 @@ section {
     padding: 40px 0;
     text-align: center;
 }
-/* About section */
+
 .hero {
     background: white;
     border-bottom: 2px solid #4CAF50; 
 }
 
+
 .profile-image {
-    width: 120px;
-    height: 120px;
-    background-color: #ccc; 
-    border-radius: 50%;
-    margin: 0 auto 15px;
+    width: 150px;
+    border-radius: 20%;
+    margin-bottom: 20px;
     display: block;
+    margin: 20px auto;
+}
+#interests{
+    display: flex;
+    gap: 20px;
+
+}
+
+
+
+.interest{
+    border: 1px solid grey;
+    border-radius: 5px;
+    flex: 1 1 250px;
+    text-align: center;
+    background-color: lightgray;
+}
+
+
+.interest img{
+    width: 80%;
+    height: 150px;
+    object-fit: cover;
 }
 
 .button {
